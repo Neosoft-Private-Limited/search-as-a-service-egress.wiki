@@ -47,11 +47,42 @@ Let's create our first realm.
 
 ![create realm](https://user-images.githubusercontent.com/65208936/158318386-92f864f4-2350-4444-9a18-2e1e56b663b4.png)
 
+## Create a client
+Initially there are no client in a new realm, so let's create one:
+
+* Open the link [[http://localhost:8080/auth/admin|links-admin-console]] and select newly created realm
+* Click `Client` (left-hand top menu)
+* Click `create ` (top-right corner of table)
+* Fill in the form with the following values:
+
+   **Client ID**: `demo_client`
+
+* Click `save`
+![create client](https://user-images.githubusercontent.com/65208936/158530278-9268b285-4a3b-423b-b44e-115bd9429cbd.png)
+
+* Click `Setting` (at top bar)
+* Fill in the form with the following values:
+
+   **Access Type**: `confidential`
+
+   **Valid Redirect URIs**:`http://localhost:8081/*`
+
+* Click `save`
+ 
+![client-setting](https://user-images.githubusercontent.com/65208936/158536161-f26c9988-9a9d-4455-a915-d031cf4ef70a.png)
+
+* Click `Credentials` (at top bar)
+
+![Screenshot (1780)](https://user-images.githubusercontent.com/65208936/158539766-ea6cb9f5-e037-44ea-8b6d-db9e17c8261e.png)
+
+* Copy `Secret` key and paste it on `application.yml` file
+
+
 ## Create a user
 
 Initially there are no users in a new realm, so let's create one:
 
-* Open the link [[http://localhost:8080/admin|links-admin-console]]
+* Open the link [[http://localhost:8080/auth/admin|links-admin-console]]
 * Click `Users` (left-hand menu)
 * Click `Add user` (top-right corner of table)
 * Fill in the form with the following values:
@@ -71,4 +102,21 @@ The user will need an initial password set to be able to login. so for that:
 
 ![Credentials](https://user-images.githubusercontent.com/65208936/158324793-e6c83a89-04c8-4ac7-9c0e-7cbaf40efe35.png)
 
+# Keycloak Server Configurations
 
+```
+keycloak:
+  realm: myrealm
+  credentials: 
+    secret: fe29A10X2658dsBSf1KNiLGDw27GbKkg
+  resource: demo_cli
+  auth-server-url: http://localhost:8080/auth
+  ssl-required: external
+  public-client: false
+```
+
+**realm** - realm name which you created
+
+**credentials** - you have to provide secret key as JWT token
+
+**resource** - client id
