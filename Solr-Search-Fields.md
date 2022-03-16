@@ -57,6 +57,23 @@ Sorts the response to a query in either ascending or descending order based on t
 
 ![order](https://user-images.githubusercontent.com/65208936/154897227-6b6b22c4-4cc3-4e6e-a844-b56ce50f9aff.png)
 
-* **Response**:
+## search-resource - Get record
 
-![Response](https://user-images.githubusercontent.com/65208936/154897308-24ff01f3-c918-4df7-be5b-7d24d0da2845.png)
+### Request
+
+![request](https://user-images.githubusercontent.com/65208936/158614587-392c177b-dcd5-4e70-b8c2-1ec02d573d12.png)
+
+### Response
+
+![response](https://user-images.githubusercontent.com/65208936/158614405-b66ee98e-dede-459d-b29a-92db4b8120de.png)
+
+## search-resource - Get record via query
+
+### Request
+
+![Request](https://user-images.githubusercontent.com/65208936/158617439-200f236f-0821-4dab-a0c4-3ee52f43cf0f.png)
+
+### Response
+
+![Response](https://user-images.githubusercontent.com/65208936/158617779-83c15a09-8b67-41e6-b632-b49f080f0d95.png)
+
