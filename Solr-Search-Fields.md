@@ -4,7 +4,7 @@
 
 ### tenantId 
 
-tenantId is a id which having one or more collection and we can search the collection or data using tenantId. 
+tenantId is a id which having one or more collection and we can search the collection using tenantId. 
 
 ### tableName
 
