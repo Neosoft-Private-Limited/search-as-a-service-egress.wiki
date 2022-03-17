@@ -1,12 +1,15 @@
-# Field Properties
+# Description
 
-### q paramerter
+## Field Properties
 
-The query (q parameter), as the name suggests, is the main query used for searching. 
-Example
-```
- q = title:james
-```
+### tenantId 
+
+tenantId is a id which having one or more collection and we can search the collection or data using tenantId. 
+
+### tableName
+
+tableName is a collection name. collection is a single index is distributed across multiple servers. collection having one or more columns to store the data.
+
 ### queryField(name)
 
 The name of the field. Field names should consist of alphanumeric or underscore characters only and not start with a digit. This is not currently strictly enforced, but other field names will not have first class support from all components and back compatibility is not guaranteed. Names with both leading and trailing underscores (e.g., _version_) are reserved. Every field must have a name.
