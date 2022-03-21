@@ -1,6 +1,6 @@
 # Description
 
-In this Egress Search as Service we can get the record with the queryField and searchTerm. Also we can get the records using partial search also. So, in this we can get the records using multiple query with the help of AND and OR operator.
+In this Egress Search as Service apllication, we have two API's and using those api we can get the records of collection. we can get the records using partial search with queryField, searchTerm and via query. So, in this we can get the records using multiple query with the help of AND and OR operator.
 
 ## Field Properties
 
