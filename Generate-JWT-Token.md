@@ -6,11 +6,11 @@ Although JWTs can be encrypted to also provide secrecy between parties, we will 
 
 # user-resource
 
-Here we are generate JWT token and for that we are passing username and password
+Here we are generate JWT token and for that we are passing username and password which created in keycloak User section.
 
 ## Request
 
-![JWT Request](https://user-images.githubusercontent.com/65208936/158611281-5c135d6d-84e6-41a2-9963-efd89d4bdb7a.png)
+![JWT Request](https://user-images.githubusercontent.com/65208936/159251631-5d69d709-3d0f-451c-9aac-3943049580a4.png)
 
 ## Response
 
