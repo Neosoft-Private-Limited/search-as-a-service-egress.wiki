@@ -15,6 +15,7 @@ tableName is a collection name. collection is a single index is distributed acro
 ### searchQuery
 
 In this search query we can pass the field name and value. In this if the partial search is enable i.e. true then we can pass the half value of that field and if partial search is not enable i.e. false then we have to pass the whole value of that field.
+
 Example
 
 partial search is not enable
@@ -38,6 +39,7 @@ Example
 ### searchTerm(*)
 
 In searchTerm, we have to pass the value of queryFiled.
+
 Example
 
 If partial search is not enable
