@@ -1,5 +1,7 @@
 # Description
 
+In this Egress Search as Service we can get the record with the queryField and searchTerm. Also we can get the records using partial search also. So, in this we can get the records using multiple query with the help of AND and OR operator.
+
 ## Field Properties
 
 ### tenantId 
@@ -35,15 +37,18 @@ Example
 
 ### searchTerm(*)
 
-The query (q parameter), as the name suggests, is the main query used for searching. 
+In searchTerm, we have to pass the value of queryFiled.
 Example
+
+If partial search is not enable
+
 ```
-q = title:james
+james
 ```
-in search term * is default value which means wildcard search
-Example
+If partial search is enable
+
 ```
-jam*
+jam
 ```
 
 ![search term](https://user-images.githubusercontent.com/65208936/154896976-6194c414-d7a5-4279-91bb-91af4552af4b.png)
