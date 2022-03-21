@@ -65,7 +65,7 @@ Initially there are no client in a new realm, so let's create one:
 
    **Access Type**: `confidential`
 
-   **Valid Redirect URIs**:`http://localhost:8081/*`
+   **Valid Redirect URIs**:`http://localhost:8082/*`
 
 * Click `save`
  
@@ -97,7 +97,7 @@ The user will need an initial password set to be able to login. so for that:
 
 * Click `Credentials` (top of the page)
 * Fill in the `Set Password` form with a password
-* Click `ON` next to `Temporary` to prevent having to update password on first login or if you dont want Temparary password you can set it to `OFF`.
+* Click `ON` next to `Temporary` to prevent having to update password on first login or if you don't want Temporary password you can set it to `OFF`.
 * Click `Set Password`
 
 ![Credentials](https://user-images.githubusercontent.com/65208936/158324793-e6c83a89-04c8-4ac7-9c0e-7cbaf40efe35.png)
