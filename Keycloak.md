@@ -69,7 +69,7 @@ Initially there are no client in a new realm, so let's create one:
 
 * Click `save`
  
-![client-setting](https://user-images.githubusercontent.com/65208936/158536161-f26c9988-9a9d-4455-a915-d031cf4ef70a.png)
+![client-setting](https://user-images.githubusercontent.com/65208936/159250928-a95c3953-e672-4527-803b-53af26746331.png)
 
 * Click `Credentials` (at top bar)
 
