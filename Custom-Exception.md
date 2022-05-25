@@ -23,6 +23,7 @@ HTTP Status Code | Error Message | HTTP Status
 -- | -- | --
 107 | under deletion process | UNDER_DELETION_PROCESS
 108 | does not exist | TABLE_NOT_FOUND
+
 </div></b><!--EndFragment-->
 </body>
 </html>
@@ -30,5 +31,17 @@ HTTP Status Code | Error Message | HTTP Status
 ### 1. Table Under Deletion
 * The tables which are under deletion , cannot be used for accessing their details and updation and as well as their names cannot be used while creating a new table. For all such scenarios UNDER_DELETION_PROCESS will be thrown.
 
+* **Request API**
+
+* **Exception Response**
+
 ### 2. Table Not Found
 * The Table Not Found Exception is thrown when we attempt to perform various with the table which does not existing on the backend server.
+
+* **Request API**
+
+![Screenshot (72)](https://user-images.githubusercontent.com/68751450/170251170-1d52e97c-59e9-46d2-ab12-9e668372629a.png)
+
+* **Exception Response**
+
+![Screenshot (73)](https://user-images.githubusercontent.com/68751450/170251299-f7bbaf53-d58d-4f6e-8abb-9ca0a1342b9e.png)
