@@ -62,5 +62,4 @@ HTTP Status Code | Error Message | HTTP Status
 
 ![Screenshot (345)](https://user-images.githubusercontent.com/87603623/170427009-d452e193-f741-46cc-b4a5-e2901450f308.png)
 
-Test
 
