@@ -53,7 +53,8 @@ If partial search is enable
 jam
 ```
 
-![search term](https://user-images.githubusercontent.com/65208936/154896976-6194c414-d7a5-4279-91bb-91af4552af4b.png)
+![Screenshot (346)](https://user-images.githubusercontent.com/87603623/170458305-257325a6-10e6-4fd9-8be1-9a92b0bca68c.png)
+
 
 ### startRecord(start)
 
