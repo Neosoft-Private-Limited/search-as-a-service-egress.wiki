@@ -50,3 +50,14 @@ HTTP Status Code | Error Message | HTTP Status
 * **Exception Response**
 
 ![Screenshot (73)](https://user-images.githubusercontent.com/68751450/170251299-f7bbaf53-d58d-4f6e-8abb-9ca0a1342b9e.png)
+
+### 3. Invalid Query Field 
+* The Invalid Query Field Exception is thrown when we try to pass a invalid query field such as an underscore or any other special character.
+
+* **Request API**
+
+![Screenshot (344)](https://user-images.githubusercontent.com/87603623/170426791-d8c0cb1b-f8c5-45ee-a0c0-744e54c067ba.png)
+
+* **Exception Response**
+
+![Screenshot (345)](https://user-images.githubusercontent.com/87603623/170427009-d452e193-f741-46cc-b4a5-e2901450f308.png)
