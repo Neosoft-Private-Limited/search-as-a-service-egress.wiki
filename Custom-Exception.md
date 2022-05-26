@@ -33,7 +33,12 @@ HTTP Status Code | Error Message | HTTP Status
 
 * **Request API**
 
+![Screenshot (342)](https://user-images.githubusercontent.com/87603623/170424480-17fd4d22-3c37-42e3-b2db-87ebb9dff6a5.png)
+
 * **Exception Response**
+
+![Screenshot (343)](https://user-images.githubusercontent.com/87603623/170424699-37f95ea5-7a8e-4759-a650-b5969801e4f9.png)
+
 
 ### 2. Table Not Found
 * The Table Not Found Exception is thrown when we attempt to perform various with the table which does not existing on the backend server.
