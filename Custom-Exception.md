@@ -61,4 +61,3 @@ HTTP Status Code | Error Message | HTTP Status
 * **Exception Response**
 
 ![Screenshot (345)](https://user-images.githubusercontent.com/87603623/170427009-d452e193-f741-46cc-b4a5-e2901450f308.png)
-![image](https://user-images.githubusercontent.com/52093993/170480902-9f9ae28c-fa72-4037-9ef0-655085719884.png)
