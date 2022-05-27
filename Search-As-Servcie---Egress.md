@@ -158,6 +158,17 @@ Example
 ### Response
 
 ![Response](https://user-images.githubusercontent.com/65208936/158617779-83c15a09-8b67-41e6-b632-b49f080f0d95.png)
+
+* In both the cases if we attempt to fetch the records while the server is down or not available , then we would be getting response as 400 along with message stating connection refused by the server. For example , here we would be executing custom query request. 
+
+### Request
+
+![image](https://user-images.githubusercontent.com/52093993/170659127-2f640ada-f53c-4d9f-a8a6-1ada67d3a4c4.png)
+
+### Response
+
+![image](https://user-images.githubusercontent.com/52093993/170659191-06e7a04d-65f4-487c-b4a3-b017240ad00b.png)
+
 # Custom Exception
 
 ### Need For Custom Exceptions
