@@ -52,7 +52,18 @@ HTTP Status Code | Error Message | HTTP Status
 
 ![Screenshot (73)](https://user-images.githubusercontent.com/68751450/170251299-f7bbaf53-d58d-4f6e-8abb-9ca0a1342b9e.png)
 
-### 3. Invalid Query Field 
+### 3. Invalid Query Format
+* The Invalid Query Format Exception is thrown when the custom query used to fetch the data is improper or not in an acceptable form by the server.
+
+* **Request API**
+
+![image](https://user-images.githubusercontent.com/52093993/170633431-31c725ff-fb0c-49e8-b031-74bf61261172.png)
+
+* **Exception Response**
+
+![image](https://user-images.githubusercontent.com/52093993/170633454-3d2ae33c-f657-45b5-9057-d36b0b119192.png)
+
+### 4. Invalid Query Field 
 * The Invalid Query Field Exception is thrown when we try to pass a invalid query field such as an underscore or any other special character.
 
 * **Request API**
