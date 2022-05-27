@@ -23,7 +23,8 @@ HTTP Status Code | Error Message | HTTP Status
 -- | -- | --
 107 | under deletion process | UNDER_DELETION_PROCESS
 108 | does not exist | TABLE_NOT_FOUND
-
+117 | Couldn't parse the search query. | INVALID_QUERY_FORMAT
+118 | Query-field validation unsuccessful. | INVALID_QUERY_FIELD
 </div></b><!--EndFragment-->
 </body>
 </html>
